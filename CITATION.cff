@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Cozzo open dataset: voice-AI benchmark results and vendor prices"
+version: "2026-12-15"
+date-released: "2026-12-15"
+type: dataset
+license: CC-BY-4.0
+url: "https://cozzo.io"
+authors:
+  - name: "Cozzo (cozzo.io)"
+abstract: "Published results from Cozzo's scripted voice-AI test calls (Rounds 2-6, October 2026, plus a December 3, 2026 speech-to-text file test) and vendor-listed prices with the date each was checked, as published on cozzo.io."
+keywords:
+  - voice AI
+  - voice agents
+  - benchmark
+  - latency
+  - pricing
